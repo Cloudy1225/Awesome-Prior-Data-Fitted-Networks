@@ -53,6 +53,9 @@ This work established PFNs as a new family of **foundation models for structured
 | arXiv 2025 | [TabPFN-2.5: Advancing the State of the Art in Tabular Foundation Models](https://arxiv.org/abs/2511.08667) | [Code](https://github.com/PriorLabs/TabPFN) |
 | arXiv 2026 | [TabPFN-3: Technical Report](https://arxiv.org/abs/2605.13986) | [Code](https://github.com/PriorLabs/TabPFN) |
 | arXiv 2026 | [TabPFN-3.5: Technical Report](https://arxiv.org/abs/2609.17895) | [Code](https://github.com/PriorLabs/TabPFN) |
+| ICML 2025 | [TabICL: A Tabular Foundation Model for In-Context Learning on Large Data](https://arxiv.org/abs/2502.05564) | [Code](https://github.com/soda-inria/tabicl) |
+| ICML 2026 | [TabICLv2: A better, faster, scalable, and open tabular foundation model](https://arxiv.org/abs/2602.11139) | [Code](https://github.com/soda-inria/tabicl) |
+| arXiv 2026 | [NVIDIA Kumo Tabular: Pushing the Accuracy–Efficiency Frontier for Tabular Prediction](https://arxiv.org/abs/2611.23001) | [Code](https://github.com/NVIDIA/structured-data-models) |
 
 **Please see the [Foundation Models for Structured Data Workshop](https://icml-structured-fm-workshop.github.io) for recent progress.**
 
@@ -64,7 +67,7 @@ The tabular foundation model technical reports.
 
 | Report | Organization | Date | Code |
 | :----- | :----------- | :--- | :--- |
-| [NVIDIA Kumo Tabular](https://huggingface.co/blog/nvidia/kumo-tabular) | NVIDIA | 2026-09-29 | [Code](https://github.com/NVIDIA/structured-data-models) |
+| [NVIDIA Kumo Tabular](https://arxiv.org/abs/2611.23001) | NVIDIA | 2026-11-17 | [Code](https://github.com/NVIDIA/structured-data-models) |
 | [TabFM](https://arxiv.org/abs/2609.37959) | Google Research | 2026-09-29 | [Code](https://github.com/google-research/tabfm) |
 | [Causilo](https://arxiv.org/abs/2609.22866) | nums-ai | 2026-09-19 | [Code](https://github.com/nums-ai/causilo) |
 | [LimiX-2](https://arxiv.org/abs/2609.17488) | Stable AI & Tsinghua University | 2026-09-15 | [Code](https://github.com/limix-ldm/LimiX) |
@@ -124,6 +127,7 @@ The tabular foundation model technical reports.
 | NeurIPS 2026 | [Tabular Foundation Model for Generative Modelling](https://arxiv.org/abs/2605.09424) | [Code](https://github.com/SilenceX12138/TabFORGE) |
 | NeurIPS 2026 | [Understanding the Surprising Generalization Properties of Tabular Foundation Models](https://arxiv.org/abs/2608.17957) | — |
 | NeurIPS 2026 | [When to Trust a PFN: Detecting Harmful Shift in Tabular Foundation Models](https://openreview.net/forum?id=ixQvsT5Hku) | — |
+| arXiv 2026 | [NVIDIA Kumo Tabular: Pushing the Accuracy–Efficiency Frontier for Tabular Prediction](https://arxiv.org/abs/2611.23001) | [Code](https://github.com/NVIDIA/structured-data-models) |
 | arXiv 2026 | [TabFM-Auto: Self-Evolving Pipelines for Tabular Foundation Models](https://arxiv.org/abs/2609.37989) | — |
 | arXiv 2026 | [TabFM: A Zero-Shot Foundation Model for Tabular Data](https://arxiv.org/abs/2609.37959) | [Code](https://github.com/google-research/tabfm) |
 | arXiv 2026 | [Causilo Technical Report](https://arxiv.org/abs/2609.22866) | [Code](https://github.com/nums-ai/causilo) |
@@ -274,6 +278,7 @@ The tabular foundation model technical reports.
 | NeurIPS 2026 | [Understanding the Surprising Generalization Properties of Tabular Foundation Models](https://arxiv.org/abs/2608.17957) | — |
 | NeurIPS 2026 | [When to Trust a PFN: Detecting Harmful Shift in Tabular Foundation Models](https://openreview.net/forum?id=ixQvsT5Hku) | — |
 | NeurIPS 2026 | [Where Tabular Foundation Models Falter on Genetic Data: Datasets That Expose and Provide a Path to Address the Gap](https://openreview.net/forum?id=3qspmxVnC1) | [Code](https://github.com/ai4pm/Bridging-Ancestry-Gaps-in-Genomic-Risk-Prediction-with-Tabular-Foundation-Models) |
+| arXiv 2026 | [NVIDIA Kumo Tabular: Pushing the Accuracy–Efficiency Frontier for Tabular Prediction](https://arxiv.org/abs/2611.23001) | [Code](https://github.com/NVIDIA/structured-data-models) |
 | arXiv 2026 | [Learning a Prior-Data Fitted Network for Graph Foundation Models via Structural Causal Model Priors](https://arxiv.org/abs/2610.38335) | [Code](https://anonymous.4open.science/r/GSCM-PFN-A3A3/) |
 | arXiv 2026 | [TabFM-Auto: Self-Evolving Pipelines for Tabular Foundation Models](https://arxiv.org/abs/2609.37989) | — |
 | arXiv 2026 | [TabFM: A Zero-Shot Foundation Model for Tabular Data](https://arxiv.org/abs/2609.37959) | [Code](https://github.com/google-research/tabfm) |
