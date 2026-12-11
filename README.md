@@ -67,6 +67,9 @@ The tabular foundation model technical reports.
 
 | Report | Organization | Date | Code |
 | :----- | :----------- | :--- | :--- |
+| [LightPFN 2](https://github.com/GioOtto/LightPFN/blob/main/paper/LightPFN2_paper.pdf) | Independent | 2026-12-08 | [Code](https://github.com/GioOtto/LightPFN) |
+| [Causilo 1.5](https://arxiv.org/abs/2612.08668) | nums-ai | 2026-12-05 | [Code](https://github.com/nums-ai/causilo) |
+| [Lattice](https://arxiv.org/abs/2612.02229) | Nanjing University & Lattice Team | 2026-12-01 | [Code](https://github.com/hachure-ai/Lattice) |
 | [NVIDIA Kumo Tabular](https://arxiv.org/abs/2611.23001) | NVIDIA | 2026-11-17 | [Code](https://github.com/NVIDIA/structured-data-models) |
 | [TabFM](https://arxiv.org/abs/2609.37959) | Google Research | 2026-09-29 | [Code](https://github.com/google-research/tabfm) |
 | [Causilo](https://arxiv.org/abs/2609.22866) | nums-ai | 2026-09-19 | [Code](https://github.com/nums-ai/causilo) |
@@ -117,6 +120,9 @@ The tabular foundation model technical reports.
 
 | Venue        | Title                                                        | Code                                                         |
 | :----------- | :----------------------------------------------------------- | :----------------------------------------------------------- |
+| Dec 2026 | [LightPFN 2: Hub-and-Spoke In-Context Learning for Tables with Millions of Rows](https://github.com/GioOtto/LightPFN/blob/main/paper/LightPFN2_paper.pdf) | [Code](https://github.com/GioOtto/LightPFN) |
+| arXiv 2026 | [Causilo 1.5 Technical Report](https://arxiv.org/abs/2612.08668) | [Code](https://github.com/nums-ai/causilo) |
+| arXiv 2026 | [Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems](https://arxiv.org/abs/2612.02229) | [Code](https://github.com/hachure-ai/Lattice) |
 | NeurIPS 2026 | [Auditing Privacy Leakage in Tabular Foundation Model Embeddings](https://openreview.net/forum?id=qLsP2gDvC0) | [Code](https://github.com/sprintml/PrivacyCliff) |
 | NeurIPS 2026 | [Benchmarking Attention for Tabular Foundation Models](https://arxiv.org/abs/2609.31306) | [Code](https://github.com/SAP-samples/tabular-attention-benchmark) |
 | NeurIPS 2026 | [Beyond IID: How General Are Tabular Foundation Models, Really?](https://arxiv.org/abs/2606.30410) | [Code](https://github.com/autogluon/tabarena) |
@@ -278,6 +284,9 @@ The tabular foundation model technical reports.
 | NeurIPS 2026 | [Understanding the Surprising Generalization Properties of Tabular Foundation Models](https://arxiv.org/abs/2608.17957) | — |
 | NeurIPS 2026 | [When to Trust a PFN: Detecting Harmful Shift in Tabular Foundation Models](https://openreview.net/forum?id=ixQvsT5Hku) | — |
 | NeurIPS 2026 | [Where Tabular Foundation Models Falter on Genetic Data: Datasets That Expose and Provide a Path to Address the Gap](https://openreview.net/forum?id=3qspmxVnC1) | [Code](https://github.com/ai4pm/Bridging-Ancestry-Gaps-in-Genomic-Risk-Prediction-with-Tabular-Foundation-Models) |
+| Dec 2026 | [LightPFN 2: Hub-and-Spoke In-Context Learning for Tables with Millions of Rows](https://github.com/GioOtto/LightPFN/blob/main/paper/LightPFN2_paper.pdf) | [Code](https://github.com/GioOtto/LightPFN) |
+| arXiv 2026 | [Causilo 1.5 Technical Report](https://arxiv.org/abs/2612.08668) | [Code](https://github.com/nums-ai/causilo) |
+| arXiv 2026 | [Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems](https://arxiv.org/abs/2612.02229) | [Code](https://github.com/hachure-ai/Lattice) |
 | arXiv 2026 | [NVIDIA Kumo Tabular: Pushing the Accuracy–Efficiency Frontier for Tabular Prediction](https://arxiv.org/abs/2611.23001) | [Code](https://github.com/NVIDIA/structured-data-models) |
 | arXiv 2026 | [Learning a Prior-Data Fitted Network for Graph Foundation Models via Structural Causal Model Priors](https://arxiv.org/abs/2610.38335) | [Code](https://anonymous.4open.science/r/GSCM-PFN-A3A3/) |
 | arXiv 2026 | [TabFM-Auto: Self-Evolving Pipelines for Tabular Foundation Models](https://arxiv.org/abs/2609.37989) | — |
@@ -434,6 +443,9 @@ The tabular foundation model technical reports.
 | :----------------------------------------------------------- | :----------------------------------------------------------- |
 | **[`automl/PFNs`](https://github.com/automl/PFNs)**          | Canonical PFN implementation; synthetic task generation, Bayesian inference via transformers. |
 | **[`google-research/tabfm`](https://github.com/google-research/tabfm)** | A pretrained tabular foundation model developed by Google Research for tabular data regression and classification. |
+| **[`nums-ai/causilo`](https://github.com/nums-ai/causilo)** | Causilo 1.5: open-weight tabular foundation model for zero-shot classification and regression. |
+| **[`hachure-ai/Lattice`](https://github.com/hachure-ai/Lattice)** | Lattice family of tabular foundation models for in-context classification, regression, and multi-output prediction. |
+| **[`GioOtto/LightPFN`](https://github.com/GioOtto/LightPFN)** | Lightweight synthetic-data tabular foundation models for classification and quantile regression, designed for scalable GPU inference. |
 | **[`PriorLabs/TabPFN`](https://github.com/PriorLabs/TabPFN)** | Official Tabular PFN implementation (classification + regression) |
 | **[`automl/nanoTabPFN`](https://github.com/automl/nanoTabPFN)** | Lightweight and educational reimplementation of TabPFN       |
 | **[`PriorLabs/tabpfn-extensions`](https://github.com/PriorLabs/tabpfn-extensions)** | Extensions: interpretability, more classes, imputation, and analysis tools |
