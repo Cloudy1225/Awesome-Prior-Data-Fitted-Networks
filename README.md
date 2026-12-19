@@ -102,6 +102,9 @@ The tabular foundation model technical reports.
 | ICML 2024    | [Is In-Context Learning in Large Language Models Bayesian? A Martingale Perspective](https://arxiv.org/abs/2406.00793) | [Code](https://github.com/meta-inf/bayes_icl)                |
 | ICML 2025    | [Can Transformers Learn Full Bayesian Inference in Context?](https://arxiv.org/abs/2501.16825) | [Code](https://github.com/ArikReuter/ICL_for_Full_Bayesian_Inference) |
 | ICML 2026    | [Transformers Can Learn Posterior Predictive Distribution In-context](https://proceedings.mlr.press/v306/kang26h.html) | [Code](https://github.com/hun-learning94/transformer-uq) |
+| ICLR 2027    | [Can Tabular Foundation Models Amortize Statistical Inference?](https://openreview.net/forum?id=ADtO50cFDC) | — |
+| ICLR 2027    | [Characterizing the Separability Gap in Prior-Data Fitted Networks](https://openreview.net/forum?id=m51bD7lgjx) | — |
+| ICLR 2027    | [Learning to Fluctuate: Statistical Foundations for Causal Tabular Pretraining](https://openreview.net/forum?id=unrtjEkmHk) | — |
 
 
 
@@ -120,6 +123,43 @@ The tabular foundation model technical reports.
 
 | Venue        | Title                                                        | Code                                                         |
 | :----------- | :----------------------------------------------------------- | :----------------------------------------------------------- |
+| ICLR 2027 | [A Natively Differentially Private Foundation Model from Noisy Chebyshev Moments](https://openreview.net/forum?id=WNMMzIJwrn) | — |
+| ICLR 2027 | [Adapting Linear-Time Architectures for Tabular In-Context Learning](https://openreview.net/forum?id=ci5rXZp0QI) | — |
+| ICLR 2027 | [Amortizing Label Shift for In-Context Tabular Prediction](https://openreview.net/forum?id=ythPZ2iLaD) | — |
+| ICLR 2027 | [Architecture Alignment with Sparse Priors in Tabular Foundation Models](https://arxiv.org/abs/2609.36883) | [Code](https://github.com/Tianqi-Zhao/ArchitecturePriorTFMs) |
+| ICLR 2027 | [Beyond Oracle Headroom: Evaluating Context Selection in Tabular Foundation Models](https://openreview.net/forum?id=CdkSYmW4cu) | — |
+| ICLR 2027 | [CARVEPrep: Model-Aware Data Preparation for Tabular Foundation Model Post-Training](https://openreview.net/forum?id=b46UkkoZIT) | — |
+| ICLR 2027 | [Can Tabular Foundation Models Amortize Statistical Inference?](https://openreview.net/forum?id=ADtO50cFDC) | — |
+| ICLR 2027 | [Characterizing Tabular Foundation Models in Early Literacy](https://openreview.net/forum?id=v7kG4uGXEJ) | — |
+| ICLR 2027 | [Characterizing the Separability Gap in Prior-Data Fitted Networks](https://openreview.net/forum?id=m51bD7lgjx) | — |
+| ICLR 2027 | [D-ICL: Decentralized In-Context Learning with Tabular Foundation Models](https://openreview.net/forum?id=iX1z5mIkuw) | — |
+| ICLR 2027 | [Debiased Prior-Data Fitted Networks for Amortized Bayesian Semi-Parametric Inference](https://openreview.net/forum?id=IhddmioLtO) | — |
+| ICLR 2027 | [Decision-TabPFN: Ordering Perishables under Unknown Demand Cycles](https://openreview.net/forum?id=bwDEyxc3jZ) | — |
+| ICLR 2027 | [Differentially Private Adaptations for Tabular Foundation Models](https://openreview.net/forum?id=L0Kgn7Uyx4) | — |
+| ICLR 2027 | [GradPAO: Gradient-Based Pseudo-Anomaly Optimization for Tabular Anomaly Detection](https://openreview.net/forum?id=ctKipVwyzz) | — |
+| ICLR 2027 | [Information-Set Confounding in Consistency Tests for Tabular Foundation Models](https://openreview.net/forum?id=x2qt73ys2A) | — |
+| ICLR 2027 | [LATTE: Bridging LLMs and Tabular Foundation Models for Tabular Learning with Strings](https://openreview.net/forum?id=ee5VY7QruR) | — |
+| ICLR 2027 | [LoopICL: Looping a single transformer block to solve tabular tasks](https://openreview.net/forum?id=27eKWCdSy4) | — |
+| ICLR 2027 | [MT-Tab: Leveraging Inter-Target Dependencies in Tabular Foundation Models for Multi-Target Prediction](https://openreview.net/forum?id=CjfiLD0imi) | — |
+| ICLR 2027 | [Mechanisms and Symmetries of Tabular Foundation Models](https://openreview.net/forum?id=23Wm3aUHF6) | — |
+| ICLR 2027 | [MotherTree: Meta-learning on synthetic data improves decision tree training](https://openreview.net/forum?id=PqNmICxBkC) | — |
+| ICLR 2027 | [OrbitTune: Input-Output Task-Orbit Symmetrization for Reliable Fine-Tuning of Tabular Foundation Models](https://openreview.net/forum?id=lQuqVt3b0c) | — |
+| ICLR 2027 | [Parameter-Efficient Distributionally Robust Adaptation of Tabular Foundation Models under Subpopulation Shift](https://openreview.net/forum?id=3jaT3mK0U5) | — |
+| ICLR 2027 | [QuTab: A Single Mutable-State Transformer for Mechanistically Interpretable Tabular In-Context Learning](https://openreview.net/forum?id=ftyxA5CVXR) | — |
+| ICLR 2027 | [Recursive Tabular Foundation Models Exhibit Behavior Consistent with Bayesian Model Selection](https://openreview.net/forum?id=pLMs1pNTwD) | — |
+| ICLR 2027 | [Rethinking Tabular Foundation Models On Data Streams](https://openreview.net/forum?id=HoP6ZjH60r) | — |
+| ICLR 2027 | [Row Selection in Context-Label Attacks on Tabular Foundation Models](https://openreview.net/forum?id=dCb3HntcgY) | — |
+| ICLR 2027 | [TAFFY: A Task-Adaptive Tabular Foundation Model with In-Context Diversity](https://openreview.net/forum?id=kplY1m9O5W) | — |
+| ICLR 2027 | [TICDA: Tabular In-Context Data attribution](https://openreview.net/forum?id=lmphORz8RT) | — |
+| ICLR 2027 | [TabACE: Robust Inference in Tabular Foundation Models via Adaptive Context Ensembling](https://openreview.net/forum?id=uUsY8NUhFV) | — |
+| ICLR 2027 | [TabFM-Auto: Self-Evolving Pipelines for Tabular Foundation Models](https://arxiv.org/abs/2609.37989) | — |
+| ICLR 2027 | [TabMF: Learning Dataset Representations with Tabular Foundation Models](https://openreview.net/forum?id=A8VXqBzs74) | — |
+| ICLR 2027 | [Tabular Foundation Models Are Effectively Shallow](https://openreview.net/forum?id=Zia17Ahafr) | — |
+| ICLR 2027 | [Tabular Selective Attention](https://openreview.net/forum?id=WIVg3A3mBq) | — |
+| ICLR 2027 | [TaskBridge: Bridging Unsupervised Tabular Anomaly Detection and In-Context Learning via Virtual Tasks](https://openreview.net/forum?id=9BAPF6L77V) | — |
+| ICLR 2027 | [Towards Principled Data Generation for Prior-Data Fitted Networks](https://openreview.net/forum?id=zm8rhu1kzf) | — |
+| ICLR 2027 | [Vulnerable Sets Need Not Yield Reliable Pointwise Rankings: Wrong-Label Causal Vulnerability in Two Tabular Foundation-Model Readouts](https://openreview.net/forum?id=oKazreE5XQ) | — |
+| ICLR 2027 | [When Less Compute Is More: Adaptive Early Exit Improves Pretrained Outlier Detection](https://openreview.net/forum?id=4HiVB5eVlZ) | — |
 | Dec 2026 | [LightPFN 2: Hub-and-Spoke In-Context Learning for Tables with Millions of Rows](https://github.com/GioOtto/LightPFN/blob/main/paper/LightPFN2_paper.pdf) | [Code](https://github.com/GioOtto/LightPFN) |
 | arXiv 2026 | [Causilo 1.5 Technical Report](https://arxiv.org/abs/2612.08668) | [Code](https://github.com/nums-ai/causilo) |
 | arXiv 2026 | [Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems](https://arxiv.org/abs/2612.02229) | [Code](https://github.com/hachure-ai/Lattice) |
@@ -134,7 +174,6 @@ The tabular foundation model technical reports.
 | NeurIPS 2026 | [Understanding the Surprising Generalization Properties of Tabular Foundation Models](https://arxiv.org/abs/2608.17957) | — |
 | NeurIPS 2026 | [When to Trust a PFN: Detecting Harmful Shift in Tabular Foundation Models](https://openreview.net/forum?id=ixQvsT5Hku) | — |
 | arXiv 2026 | [NVIDIA Kumo Tabular: Pushing the Accuracy–Efficiency Frontier for Tabular Prediction](https://arxiv.org/abs/2611.23001) | [Code](https://github.com/NVIDIA/structured-data-models) |
-| arXiv 2026 | [TabFM-Auto: Self-Evolving Pipelines for Tabular Foundation Models](https://arxiv.org/abs/2609.37989) | — |
 | arXiv 2026 | [TabFM: A Zero-Shot Foundation Model for Tabular Data](https://arxiv.org/abs/2609.37959) | [Code](https://github.com/google-research/tabfm) |
 | arXiv 2026 | [Causilo Technical Report](https://arxiv.org/abs/2609.22866) | [Code](https://github.com/nums-ai/causilo) |
 | arXiv 2026 | [TabPFN-3.5: Technical Report](https://arxiv.org/abs/2609.17895) | [Code](https://github.com/PriorLabs/TabPFN) |
@@ -185,16 +224,19 @@ The tabular foundation model technical reports.
 | NeurIPS 2026 | [Benchmarking Attention for Tabular Foundation Models](https://arxiv.org/abs/2609.31306) | [Code](https://github.com/SAP-samples/tabular-attention-benchmark) |
 | NeurIPS 2026 | [Where Tabular Foundation Models Falter on Genetic Data: Datasets That Expose and Provide a Path to Address the Gap](https://doi.org/10.64898/2026.09.25.754520) | [Code](https://github.com/ai4pm/Bridging-Ancestry-Gaps-in-Genomic-Risk-Prediction-with-Tabular-Foundation-Models) |
 | NeurIPS 2026 | [TabBioMed: A Large-Scale Benchmark for Biomedical Tabular Learning](https://openreview.net/forum?id=4WpEeaOeGW) | [Code](https://huggingface.co/BenchmarkDatasets)             |
-| arXiv 2026   | [ScoringBench: A Benchmark for Evaluating Tabular Foundation Models with Proper Scoring Rules](https://arxiv.org/abs/2603.29928) | [Code](https://github.com/jonaslandsgesell/ScoringBench)     |
 | arXiv 2026   | [TabReliBench: Evaluating Tabular Foundation Models Beyond Predictive Accuracy](https://arxiv.org/abs/2610.13654) | [Code](https://github.com/Tianqi-Zhao/TabReliBench)     |
 | arXiv 2026   | [Advancing Open and Reproducible Relational Learning: RelArena-α, TabPFN-Rel and RPI](https://arxiv.org/abs/2608.16319) | [Code](https://github.com/PriorLabs/relarena)                |
-| arXiv 2026   | [TabBench-Bio: A Living Benchmark for Machine Learning on High-Dimensional Biomedical Tables](https://arxiv.org/abs/2609.07441) | [Code](https://tabbench-bio.eu)                              |
 | arXiv 2026   | [V4FinBench: Benchmarking Tabular Foundation Models, LLMs, and Standard Methods on Corporate Bankruptcy Prediction](https://arxiv.org/abs/2605.10896) | [Code](https://github.com/genwro-ai/V4FinBench)              |
+| ICLR 2027    | [A Controlled Study of Scaling Training Data in Tabular Machine Learning](https://openreview.net/forum?id=7HPFlaMcTZ) | — |
+| ICLR 2027    | [ScoringBench: A Benchmark for Evaluating Tabular Foundation Models with Proper Scoring Rules](https://arxiv.org/abs/2603.29928) | [Code](https://github.com/jonaslandsgesell/ScoringBench)     |
+| ICLR 2027    | [TabBench-Bio: A Living Benchmark for Machine Learning on High-Dimensional Biomedical Tables](https://arxiv.org/abs/2609.07441) | [Code](https://tabbench-bio.eu)                              |
 
 ### On Time Series
 
 | Venue                | Title                                                        | Code                                                    |
 | :------------------- | :----------------------------------------------------------- | :------------------------------------------------------ |
+| ICLR 2027            | [Joint Prior-Fitted Prediction for Partially Observed Multivariate Time Series](https://openreview.net/forum?id=74CvVWINcF) | — |
+| ICLR 2027            | [TimEE: End-to-end Time Series Classification via In-Context Learning](https://openreview.net/forum?id=OZXwQZJuMz) | — |
 | Mistral 2026         | [Timestral: Mistral's Family of Time-Series Foundation Models](https://mistral.ai/news/timestral/) | [Code](https://github.com/mistralai/timestral)        |
 | NeurIPS 2026         | [DynaPFN: Zero-Shot Dynamical System Forecasting with Tabular Prior-Fitted Networks](https://openreview.net/forum?id=m581slK2rD) | [Code](https://github.com/chiararov/DynaPFN)                                                       |
 | NeurIPS 2026         | [TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting](https://arxiv.org/abs/2510.25502) | [Code](https://github.com/automl/TempoPFN)              |
@@ -212,6 +254,9 @@ The tabular foundation model technical reports.
 
 | Venue      | Title                                                        | Code                                                |
 | :--------- | :----------------------------------------------------------- | :-------------------------------------------------- |
+| ICLR 2027  | [Graph Neural Diffusion as the Prior for In-Context Node Classification](https://openreview.net/forum?id=k6Pd98Z9pu) | — |
+| ICLR 2027  | [LPLP: Learning Patterns for Link Prediction from Context](https://openreview.net/forum?id=UiLIbJ9scW) | — |
+| ICLR 2027  | [Looping in Context: Node Classification with Looped Prior-Fitted Networks](https://openreview.net/forum?id=Sp9jcZDRoC) | — |
 | arXiv 2026 | [Learning a Prior-Data Fitted Network for Graph Foundation Models via Structural Causal Model Priors](https://arxiv.org/abs/2610.38335) | [Code](https://anonymous.4open.science/r/GSCM-PFN-A3A3/) |
 | arXiv 2026 | [Towards One-for-All Foundation Model for Attributed Graph Clustering](https://arxiv.org/abs/2610.07778) | [Code](https://github.com/Cloudy1225/OFAG)          |
 | arXiv 2026 | [To Learn is to Wander: Learning Across Graphs and Tasks with Random Walks](https://arxiv.org/abs/2610.06694) | [Code](https://github.com/louistichelman/wander-gfm) |
@@ -240,6 +285,11 @@ The tabular foundation model technical reports.
 
 | Venue        | Title                                                        | Code                                                   |
 | :----------- | :----------------------------------------------------------- | :----------------------------------------------------- |
+| ICLR 2027    | [A Foundation Model for Policy In-Context Longitudinal Causal Effect Estimation](https://openreview.net/forum?id=hDeSNInVWk) | — |
+| ICLR 2027    | [Amortizing Causal Sensitivity Analysis via Prior Data-Fitted Networks](https://openreview.net/forum?id=LNDn6Nbr2h) | — |
+| ICLR 2027    | [DCD-PFN: A Decoupling-Aware Foundation Model for Causal Discovery](https://openreview.net/forum?id=FUSuNqVtsV) | — |
+| ICLR 2027    | [Learning to Fluctuate: Statistical Foundations for Causal Tabular Pretraining](https://openreview.net/forum?id=unrtjEkmHk) | — |
+| ICLR 2027    | [What You Observe Determines How You Identify Causal Effects: Evaluating Causal Models across Observational Views](https://openreview.net/forum?id=A4D0Gz5VV2) | — |
 | NeurIPS 2026 | [Learning Causal Orderings for In-Context Tabular Prediction](https://arxiv.org/abs/2605.22335) | — |
 | NeurIPS 2026 | [MapPFN: Learning Causal Perturbation Maps in Context](https://arxiv.org/abs/2601.21092) | [Code](https://github.com/marvinsxtr/MapPFN) |
 | ICML 2026 | [Unveiling Prior-Data Fitted Networks on Causal Effect Estimation: Pre-Training or Fine-Tuning](https://openreview.net/forum?id=YjPDsCH5zg) | — |
@@ -254,6 +304,10 @@ The tabular foundation model technical reports.
 
 | Venue | Title | Code |
 | :---- | :---- | :--- |
+| ICLR 2027 | [BrainPFN: Amortized Brain-Behaviour Prediction via Prior-Data Fitted Networks](https://openreview.net/forum?id=NXCIy3ulhn) | — |
+| ICLR 2027 | [GeneICL: A Tabular Foundation Model for Bulk Transcriptomics](https://openreview.net/forum?id=vqXZRvGinH) | — |
+| ICLR 2027 | [SurvICL: a Foundation Model for In-Context Survival Analysis](https://openreview.net/forum?id=KpUbdBhfy4) | — |
+| ICLR 2027 | [Tabular In-Context Learning for Structural Generalization in Molecular Property Prediction](https://openreview.net/forum?id=xwnxpBcsr1) | — |
 | NeurIPS 2026 | [PDE-PFN: Prior-Data Fitted Neural PDE Solver](https://arxiv.org/abs/2610.13334) | — |
 | NeurIPS 2026 | [SurvivalPFN: Amortizing Survival Prediction via In-Context Bayesian Inference](https://arxiv.org/abs/2605.15488) | [Code](https://github.com/rgklab/SurvivalPFN) |
 | NeurIPS 2026 | [Where Tabular Foundation Models Falter on Genetic Data: Datasets That Expose and Provide a Path to Address the Gap](https://openreview.net/forum?id=3qspmxVnC1) | [Code](https://github.com/ai4pm/Bridging-Ancestry-Gaps-in-Genomic-Risk-Prediction-with-Tabular-Foundation-Models) |
@@ -265,6 +319,61 @@ The tabular foundation model technical reports.
 
 | Venue                  | Title                                                        | Code                                                         |
 | :--------------------- | :----------------------------------------------------------- | :----------------------------------------------------------- |
+| ICLR 2027 | [A Foundation Model for Policy In-Context Longitudinal Causal Effect Estimation](https://openreview.net/forum?id=hDeSNInVWk) | — |
+| ICLR 2027 | [A Natively Differentially Private Foundation Model from Noisy Chebyshev Moments](https://openreview.net/forum?id=WNMMzIJwrn) | — |
+| ICLR 2027 | [Adapting Linear-Time Architectures for Tabular In-Context Learning](https://openreview.net/forum?id=ci5rXZp0QI) | — |
+| ICLR 2027 | [Amortized Off-Policy Evaluation for LLMs](https://openreview.net/forum?id=fFbZ3xcTAS) | — |
+| ICLR 2027 | [Amortizing Causal Sensitivity Analysis via Prior Data-Fitted Networks](https://openreview.net/forum?id=LNDn6Nbr2h) | — |
+| ICLR 2027 | [Amortizing Label Shift for In-Context Tabular Prediction](https://openreview.net/forum?id=ythPZ2iLaD) | — |
+| ICLR 2027 | [Architecture Alignment with Sparse Priors in Tabular Foundation Models](https://arxiv.org/abs/2609.36883) | [Code](https://github.com/Tianqi-Zhao/ArchitecturePriorTFMs) |
+| ICLR 2027 | [Beyond Oracle Headroom: Evaluating Context Selection in Tabular Foundation Models](https://openreview.net/forum?id=CdkSYmW4cu) | — |
+| ICLR 2027 | [BrainPFN: Amortized Brain-Behaviour Prediction via Prior-Data Fitted Networks](https://openreview.net/forum?id=NXCIy3ulhn) | — |
+| ICLR 2027 | [CARVEPrep: Model-Aware Data Preparation for Tabular Foundation Model Post-Training](https://openreview.net/forum?id=b46UkkoZIT) | — |
+| ICLR 2027 | [Can Tabular Foundation Models Amortize Statistical Inference?](https://openreview.net/forum?id=ADtO50cFDC) | — |
+| ICLR 2027 | [Characterizing Tabular Foundation Models in Early Literacy](https://openreview.net/forum?id=v7kG4uGXEJ) | — |
+| ICLR 2027 | [Characterizing the Separability Gap in Prior-Data Fitted Networks](https://openreview.net/forum?id=m51bD7lgjx) | — |
+| ICLR 2027 | [D-ICL: Decentralized In-Context Learning with Tabular Foundation Models](https://openreview.net/forum?id=iX1z5mIkuw) | — |
+| ICLR 2027 | [DCD-PFN: A Decoupling-Aware Foundation Model for Causal Discovery](https://openreview.net/forum?id=FUSuNqVtsV) | — |
+| ICLR 2027 | [Debiased Prior-Data Fitted Networks for Amortized Bayesian Semi-Parametric Inference](https://openreview.net/forum?id=IhddmioLtO) | — |
+| ICLR 2027 | [Decision-TabPFN: Ordering Perishables under Unknown Demand Cycles](https://openreview.net/forum?id=bwDEyxc3jZ) | — |
+| ICLR 2027 | [Differentially Private Adaptations for Tabular Foundation Models](https://openreview.net/forum?id=L0Kgn7Uyx4) | — |
+| ICLR 2027 | [GeneICL: A Tabular Foundation Model for Bulk Transcriptomics](https://openreview.net/forum?id=vqXZRvGinH) | — |
+| ICLR 2027 | [GradPAO: Gradient-Based Pseudo-Anomaly Optimization for Tabular Anomaly Detection](https://openreview.net/forum?id=ctKipVwyzz) | — |
+| ICLR 2027 | [Graph Neural Diffusion as the Prior for In-Context Node Classification](https://openreview.net/forum?id=k6Pd98Z9pu) | — |
+| ICLR 2027 | [Information-Set Confounding in Consistency Tests for Tabular Foundation Models](https://openreview.net/forum?id=x2qt73ys2A) | — |
+| ICLR 2027 | [Joint Prior-Fitted Prediction for Partially Observed Multivariate Time Series](https://openreview.net/forum?id=74CvVWINcF) | — |
+| ICLR 2027 | [LATTE: Bridging LLMs and Tabular Foundation Models for Tabular Learning with Strings](https://openreview.net/forum?id=ee5VY7QruR) | — |
+| ICLR 2027 | [LPLP: Learning Patterns for Link Prediction from Context](https://openreview.net/forum?id=UiLIbJ9scW) | — |
+| ICLR 2027 | [Learning to Fluctuate: Statistical Foundations for Causal Tabular Pretraining](https://openreview.net/forum?id=unrtjEkmHk) | — |
+| ICLR 2027 | [LoopICL: Looping a single transformer block to solve tabular tasks](https://openreview.net/forum?id=27eKWCdSy4) | — |
+| ICLR 2027 | [Looping in Context: Node Classification with Looped Prior-Fitted Networks](https://openreview.net/forum?id=Sp9jcZDRoC) | — |
+| ICLR 2027 | [MT-Tab: Leveraging Inter-Target Dependencies in Tabular Foundation Models for Multi-Target Prediction](https://openreview.net/forum?id=CjfiLD0imi) | — |
+| ICLR 2027 | [Mechanisms and Symmetries of Tabular Foundation Models](https://openreview.net/forum?id=23Wm3aUHF6) | — |
+| ICLR 2027 | [MotherTree: Meta-learning on synthetic data improves decision tree training](https://openreview.net/forum?id=PqNmICxBkC) | — |
+| ICLR 2027 | [OrbitTune: Input-Output Task-Orbit Symmetrization for Reliable Fine-Tuning of Tabular Foundation Models](https://openreview.net/forum?id=lQuqVt3b0c) | — |
+| ICLR 2027 | [PFN-TS: Thompson Sampling for Contextual Bandits via Prior-Data Fitted Networks](https://openreview.net/forum?id=DOImDIPjJh) | — |
+| ICLR 2027 | [Parameter-Efficient Distributionally Robust Adaptation of Tabular Foundation Models under Subpopulation Shift](https://openreview.net/forum?id=3jaT3mK0U5) | — |
+| ICLR 2027 | [Prior-Data Fitted Networks for In-Context Off-Policy Evaluation](https://openreview.net/forum?id=oCe9jXGzQE) | — |
+| ICLR 2027 | [QuTab: A Single Mutable-State Transformer for Mechanistically Interpretable Tabular In-Context Learning](https://openreview.net/forum?id=ftyxA5CVXR) | — |
+| ICLR 2027 | [Recursive Tabular Foundation Models Exhibit Behavior Consistent with Bayesian Model Selection](https://openreview.net/forum?id=pLMs1pNTwD) | — |
+| ICLR 2027 | [Rethinking Tabular Foundation Models On Data Streams](https://openreview.net/forum?id=HoP6ZjH60r) | — |
+| ICLR 2027 | [Row Selection in Context-Label Attacks on Tabular Foundation Models](https://openreview.net/forum?id=dCb3HntcgY) | — |
+| ICLR 2027 | [Solver-Label-Free Pretraining for In-Context Primal Solution Prediction in ILPs](https://openreview.net/forum?id=NcylgTdPFB) | — |
+| ICLR 2027 | [SurvICL: a Foundation Model for In-Context Survival Analysis](https://openreview.net/forum?id=KpUbdBhfy4) | — |
+| ICLR 2027 | [TAFFY: A Task-Adaptive Tabular Foundation Model with In-Context Diversity](https://openreview.net/forum?id=kplY1m9O5W) | — |
+| ICLR 2027 | [TICDA: Tabular In-Context Data attribution](https://openreview.net/forum?id=lmphORz8RT) | — |
+| ICLR 2027 | [TabACE: Robust Inference in Tabular Foundation Models via Adaptive Context Ensembling](https://openreview.net/forum?id=uUsY8NUhFV) | — |
+| ICLR 2027 | [TabFM-Auto: Self-Evolving Pipelines for Tabular Foundation Models](https://arxiv.org/abs/2609.37989) | — |
+| ICLR 2027 | [TabMF: Learning Dataset Representations with Tabular Foundation Models](https://openreview.net/forum?id=A8VXqBzs74) | — |
+| ICLR 2027 | [Tabular Foundation Models Are Effectively Shallow](https://openreview.net/forum?id=Zia17Ahafr) | — |
+| ICLR 2027 | [Tabular In-Context Learning for Structural Generalization in Molecular Property Prediction](https://openreview.net/forum?id=xwnxpBcsr1) | — |
+| ICLR 2027 | [Tabular Selective Attention](https://openreview.net/forum?id=WIVg3A3mBq) | — |
+| ICLR 2027 | [TaskBridge: Bridging Unsupervised Tabular Anomaly Detection and In-Context Learning via Virtual Tasks](https://openreview.net/forum?id=9BAPF6L77V) | — |
+| ICLR 2027 | [TimEE: End-to-end Time Series Classification via In-Context Learning](https://openreview.net/forum?id=OZXwQZJuMz) | — |
+| ICLR 2027 | [Towards Principled Data Generation for Prior-Data Fitted Networks](https://openreview.net/forum?id=zm8rhu1kzf) | — |
+| ICLR 2027 | [Vulnerable Sets Need Not Yield Reliable Pointwise Rankings: Wrong-Label Causal Vulnerability in Two Tabular Foundation-Model Readouts](https://openreview.net/forum?id=oKazreE5XQ) | — |
+| ICLR 2027 | [What You Observe Determines How You Identify Causal Effects: Evaluating Causal Models across Observational Views](https://openreview.net/forum?id=A4D0Gz5VV2) | — |
+| ICLR 2027 | [When Less Compute Is More: Adaptive Early Exit Improves Pretrained Outlier Detection](https://openreview.net/forum?id=4HiVB5eVlZ) | — |
 | NeurIPS 2026 | [Auditing Privacy Leakage in Tabular Foundation Model Embeddings](https://openreview.net/forum?id=qLsP2gDvC0) | [Code](https://github.com/sprintml/PrivacyCliff) |
 | NeurIPS 2026 | [Benchmarking Attention for Tabular Foundation Models](https://arxiv.org/abs/2609.31306) | [Code](https://github.com/SAP-samples/tabular-attention-benchmark) |
 | NeurIPS 2026 | [Beyond IID: How General Are Tabular Foundation Models, Really?](https://arxiv.org/abs/2606.30410) | [Code](https://github.com/autogluon/tabarena) |
@@ -289,7 +398,6 @@ The tabular foundation model technical reports.
 | arXiv 2026 | [Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems](https://arxiv.org/abs/2612.02229) | [Code](https://github.com/hachure-ai/Lattice) |
 | arXiv 2026 | [NVIDIA Kumo Tabular: Pushing the Accuracy–Efficiency Frontier for Tabular Prediction](https://arxiv.org/abs/2611.23001) | [Code](https://github.com/NVIDIA/structured-data-models) |
 | arXiv 2026 | [Learning a Prior-Data Fitted Network for Graph Foundation Models via Structural Causal Model Priors](https://arxiv.org/abs/2610.38335) | [Code](https://anonymous.4open.science/r/GSCM-PFN-A3A3/) |
-| arXiv 2026 | [TabFM-Auto: Self-Evolving Pipelines for Tabular Foundation Models](https://arxiv.org/abs/2609.37989) | — |
 | arXiv 2026 | [TabFM: A Zero-Shot Foundation Model for Tabular Data](https://arxiv.org/abs/2609.37959) | [Code](https://github.com/google-research/tabfm) |
 | arXiv 2026 | [Causilo Technical Report](https://arxiv.org/abs/2609.22866) | [Code](https://github.com/nums-ai/causilo) |
 | arXiv 2026 | [TabPFN-3.5: Technical Report](https://arxiv.org/abs/2609.17895) | [Code](https://github.com/PriorLabs/TabPFN) |
@@ -297,7 +405,6 @@ The tabular foundation model technical reports.
 | arXiv 2026 | [Xiaomi-TabLDM: A Tabular Foundation Model Technical Report](https://arxiv.org/abs/2609.03880) | [Code](https://github.com/xiaomi-research/xiaomi-tabldm) |
 | arXiv 2026 | [EXAONE Tabular 1.0 : Technical Report](https://arxiv.org/abs/2608.25774) | [Code](https://github.com/LGAI-Research/EXAONE-Tabular) |
 | arXiv 2026 | [Uncertainty Decomposition for Bayes-Filtered Transformers via Bayesian Predictive Inference](https://arxiv.org/abs/2602.04596) | [Code](https://github.com/weiyaw/ud4pfn) |
-| arXiv 2026 | [Architecture Alignment With Sparse Priors in Tabular Foundation Models](https://arxiv.org/abs/2609.36883) | [Code](https://github.com/Tianqi-Zhao/ArchitecturePriorTFMs) |
 | Nature Communications 2026 | [A multi-fidelity tabular prior-data fitted network model for accurate prediction and uncertainty quantification](https://www.nature.com/articles/s41467-026-75163-w) | [Code](https://github.com/Rockou/MFTabPFN)         |
 | FMSD @ ICML 2026 | [PerturbPFN: Probing the Limits of Synthetic Priors in Drug Perturbation Modelling](https://arxiv.org/abs/2607.23447) | — |
 | KDD 2026               | [StablePFN: Stable Prediction with Causal-Aware Tabular Foundation Model](https://dl.acm.org/doi/10.1145/3770855.3818030) | [Code](https://github.com/GuanZhengkang/StablePFN)           |
